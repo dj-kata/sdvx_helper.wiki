@@ -17,7 +17,11 @@ v.1.0.13でライバル機能を追加しました。
 3. (一度アプリを終了するとcsvが保存されます)自分のcsvファイルを右クリックして```Googleドライブで共有```を選択し、一般的なアクセスの部分を**リンクを知っている全員**に変更する。
 4. ```リンクをコピー```を押して取得したURLをライバルに教える
 
-![image](https://github.com/dj-kata/sdvx_helper/assets/61326119/9886d6a4-c074-482a-9815-5f61ca9b7625)
+2については、以下のようにGoogle Drive上のフォルダを選択してください。  
+![image](https://github.com/dj-kata/sdvx_helper/assets/61326119/7f2acc54-fdc9-4f12-bcb5-d628b4b3f8fd)
+
+3については、以下のようになっていればOKです。  
+![image](https://github.com/dj-kata/sdvx_helper/assets/61326119/d7a195ea-91c9-4bbc-8f03-ae15dd0f555c)
 
 PCにGoogleドライブをインストールしたくない場合は、csvファイルを自分でGoogleドライブにアップロードしても一応OKです。  
 
