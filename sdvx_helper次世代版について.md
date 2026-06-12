@@ -14,7 +14,7 @@
 <img width="1665" alt="image" src="https://github.com/user-attachments/assets/3056221e-0857-4759-88b1-8f167454ad99" />
 
 # 設定方法
-[このファイル](https://github.com/dj-kata/sdvx_helper/releases/download/v.1.0.56/v2.zip)をDLし、好きなフォルダに解凍してください。  
+[このファイル](https://github.com/dj-kata/sdvx_helper/releases/download/v.1.0.57/v2.zip)をDLし、好きなフォルダに解凍してください。  
 特に設定しなくても検出できるようになっています。  
 template/whole_layout_1.htmlを置くだけで基本的な情報を出せるのでこちらがおすすめです。
 
