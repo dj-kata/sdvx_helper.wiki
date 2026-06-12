@@ -9,7 +9,7 @@
 - OBSも必須じゃなくなった(デフォルトでゲーム画面を直接読むようになっている)
 - ゲーム画面全体のHTML(template/whole_layout_1.html)を追加
 
-<img width="1665" height="934" alt="image" src="https://github.com/user-attachments/assets/3056221e-0857-4759-88b1-8f167454ad99" />
+<img width="1665" alt="image" src="https://github.com/user-attachments/assets/3056221e-0857-4759-88b1-8f167454ad99" />
 
 # 設定方法
 好きなフォルダに解凍してください。  
