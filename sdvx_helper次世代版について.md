@@ -11,6 +11,7 @@
 - OBSも必須じゃなくなった(デフォルトでゲーム画面を直接読むようになっている)
 - ゲーム画面全体のHTML(template/whole_layout_1.html)を追加
 - 画像保存形式について、png/jpgを選択可能に
+  - pngで1枚2MB程度 -> jpgだと1枚500KB程度まで削減可能
 - OBS制御設定において、指定ソースのキャプチャを指定タイミングに保存する機能を追加
 
 <img width="1665" alt="image" src="https://github.com/user-attachments/assets/3056221e-0857-4759-88b1-8f167454ad99" />
