@@ -15,8 +15,11 @@
   - pngで1枚2MB程度 -> jpgだと1枚500KB程度まで削減可能
 - OBS制御設定において、指定ソースのキャプチャを指定タイミングに保存する機能を追加
   - アプリ終了時にtoday_result.htmlのキャプチャをリザルトのフォルダに保存、みたいなことが可能
+- リザルト画像について、情報部のみトリミングする設定を追加
 
 <img width="1665" alt="image" src="https://github.com/user-attachments/assets/3056221e-0857-4759-88b1-8f167454ad99" />
+<img width="728" alt="image" src="https://github.com/user-attachments/assets/3d5e49f2-3d5a-483e-ac48-ba3816990381" />
+
 
 # 設定方法
 [このファイル](https://github.com/dj-kata/sdvx_helper/releases/download/v.1.0.57/v2.zip)をDLし、好きなフォルダに解凍してください。  
@@ -41,5 +44,10 @@ portal連携も使えます。
 - 2026/6/14 14:40 OBS自動制御機能周りのバグ修正
 - 2026/6/16 22:25 nowplayingビューについて、HTMLエンティティによって表示がおかしいものがあったので対策
 - 2026/6/21 18:30 レイアウト調整、一部HTMLに対するHTMLエンティティ対応、画像パーツが点滅しないように修正
-- 2026/7/13 02:00 バグ修正、レイアウト調整、webhook機能追加、設定項目を追加、(開発用)未識別画像の報告機能追加
+- 2026/7/13 02:00 バグ修正、機能追加
+  - レイアウト調整
+  - Discord連携機能追加
+  - 設定項目を追加
+  - (開発用)未識別画像の報告機能追加
+  - リザルト画像保存時のトリミング機能追加
 <img width="728" height="297" alt="image" src="https://github.com/user-attachments/assets/29467cbd-16e1-4ce9-970c-0dcf856b3259" />
