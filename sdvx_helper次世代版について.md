@@ -41,3 +41,5 @@ portal連携も使えます。
 - 2026/6/14 14:40 OBS自動制御機能周りのバグ修正
 - 2026/6/16 22:25 nowplayingビューについて、HTMLエンティティによって表示がおかしいものがあったので対策
 - 2026/6/21 18:30 レイアウト調整、一部HTMLに対するHTMLエンティティ対応、画像パーツが点滅しないように修正
+- 2026/7/13 02:00 バグ修正、レイアウト調整、webhook機能追加、設定項目を追加
+<img width="728" height="297" alt="image" src="https://github.com/user-attachments/assets/29467cbd-16e1-4ce9-970c-0dcf856b3259" />
