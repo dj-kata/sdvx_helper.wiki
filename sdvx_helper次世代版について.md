@@ -18,7 +18,7 @@
 - リザルト画像について、情報部のみトリミングする設定を追加
 
 <img width="1665" alt="image" src="https://github.com/user-attachments/assets/3056221e-0857-4759-88b1-8f167454ad99" />
-<img width="1080" alt="sdvx_odds and ends_MXM_990_ex4978_EXC-COMP_20260712_234133" src="https://github.com/user-attachments/assets/18865675-9a93-4915-a7ad-02ad5ca50199" />
+<img width="600" alt="sdvx_odds and ends_MXM_990_ex4978_EXC-COMP_20260712_234133" src="https://github.com/user-attachments/assets/18865675-9a93-4915-a7ad-02ad5ca50199" />
 
 
 
