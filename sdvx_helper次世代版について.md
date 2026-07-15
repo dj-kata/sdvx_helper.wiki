@@ -57,5 +57,6 @@ portal連携も使えます。
   - `template/whole_layout_2.html`を追加。
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/6fb2114a-2491-40eb-9756-56198337670d" />
 
+- 2026/7/15 ライバルの無効化機能を追加
 # メモ
 ライバルの無効化機能を追加
