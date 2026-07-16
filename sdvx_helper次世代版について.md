@@ -52,6 +52,7 @@ portal連携も使えます。
   - (開発用)未識別画像の報告機能追加
   - リザルト画像保存時のトリミング機能追加
 <img width="728" height="297" alt="image" src="https://github.com/user-attachments/assets/29467cbd-16e1-4ce9-970c-0dcf856b3259" />
+
 - 2026/7/13 12:20 デザイン調整
   - `template/whole_layout_2.html`を追加。
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/6fb2114a-2491-40eb-9756-56198337670d" />
