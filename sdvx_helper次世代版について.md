@@ -1,7 +1,7 @@
 さらなる安定化・高機能化に向け、次世代版をリリースします。  
 もう少し調整したい状況ですが、動くようにはなっているので先行的に公開しています。
 
-自動アップデートにはまだ含めておらず、現状は手動でのインストールが必要です。
+自動アップデートにはまだ含めておらず、現状は手動でのインストールが必要です。v2プレリリース内での更新も手動となります。
 
 # 主な新機能
 - プレー中に情報が更新されるスコアビューワ(ツールから起動可)
@@ -51,12 +51,13 @@ portal連携も使えます。
   - 設定項目を追加
   - (開発用)未識別画像の報告機能追加
   - リザルト画像保存時のトリミング機能追加
-<img width="728" height="297" alt="image" src="https://github.com/user-attachments/assets/29467cbd-16e1-4ce9-970c-0dcf856b3259" />
-
+<img width="728" height="297" alt="image" src="https://github.com/user-attachments/assets/29467cbd-16e1-4ce9-970c-0dcf856b3259" />  
 - 2026/7/13 12:20 デザイン調整
   - `template/whole_layout_2.html`を追加。
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/6fb2114a-2491-40eb-9756-56198337670d" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/6fb2114a-2491-40eb-9756-56198337670d" />  
 
 - 2026/7/15 ライバルの無効化機能を追加
+- 2026/7/16 11:30 ターゲットスコアをEXスコアにした場合の挙動を修正
+
 # メモ
 ライバルの無効化機能を追加
