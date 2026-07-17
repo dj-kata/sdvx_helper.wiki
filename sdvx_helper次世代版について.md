@@ -25,6 +25,7 @@
 - ライバル機能について、ライバルごとに有効・無効の設定を追加
 
 <img width="1462" alt="image" src="https://github.com/user-attachments/assets/7c40f6b2-f881-4542-a3c3-af7a9686ee56" />
+<img width="1448" alt="image" src="https://github.com/user-attachments/assets/aa126bc5-a65a-433e-af04-1877b7ac7e06" />
 <img width="600" alt="sdvx_odds and ends_MXM_990_ex4978_EXC-COMP_20260712_234133" src="https://github.com/user-attachments/assets/18865675-9a93-4915-a7ad-02ad5ca50199" />
 
 
