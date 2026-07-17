@@ -40,10 +40,15 @@ OBSwebsocketについては、インストールされていない場合は[こ�
 OBSのメニューバー内ツール→WebSocketサーバ設定で以下のように設定してあればOK。
 ![image](https://github.com/dj-kata/sdvx_helper/assets/61326119/7b4fd58e-9e0c-4ffc-a875-3ec427312012)
 
-## 2. sdvx_helper.exeを実行し、メニューバーから設定を開く
-## 3. 1で設定したポート番号とパスワードを入力する。
-OBSに接続できませんの表示が出る場合はこの辺を疑いましょう。  
-![image](https://github.com/dj-kata/sdvx_helper/assets/61326119/6b63586e-8d9f-4429-876f-2fe12fefe459)
+## 2. 必要に応じてキャプチャ方式を変更する
+sdvx_helper.exeを実行し、メニューバーから基本設定を開く。  
+画面取得をOBSWebSocketとしたい場合は、`キャプチャ設定`タブ内のキャプチャ方式について`OBS WebSocket`を選択し、OKをクリックする。
+
+## 3. WebSocket設定
+ファイル->OBS制御設定を選択する。
+
+OBS接続状態が`未接続`となる場合はこの辺を疑いましょう。  
+<img width="1127" alt="image" src="https://github.com/user-attachments/assets/1dd6e62c-ceb0-48c5-9abf-80dbf319de97" />
 
 ## 4. 設定画面を閉じる
 ## 5. メニューバーからOBS制御設定を開く
