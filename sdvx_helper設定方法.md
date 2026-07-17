@@ -1,12 +1,43 @@
+# 推奨環境
+以下の環境で検証しています。  
+```
+OS: Windows10 64bit(22H2)
+CPU: Intel系(i7-12700F)
+GPU: NVIDIA系(RTX3050)
+ウイルス対策ソフト: Windows Defender
+OBS: 29.1.2
+```
+
+最新のWebSocket APIを使う都合上、OBSは28以降が必須となります。
+CPUはAMD系でも問題ないはずです。
+OBSとの通信(tcp4444)を行うため、ウイルス対策ソフトによってはブロックされる可能性があります。  
+
 # ダウンロードとインストール
+[Releaseページ](https://github.com/dj-kata/sdvx_helper/releases)の一番上にあるsdvx_helper.zipをダウンロードし、好きなフォルダ(デスクトップ以外)に解凍してください。  
+sdvx_helper.exeをクリックすると実行できます。
+
+自動アップデート機能を搭載しており、更新データがある際は起動時にアップデートが走るようになっています。  
 
 # 初期設定
+## sdvx_helper portalの設定(推奨)
+必須ではないですが設定することをおすすめします。  
 
-# sdvx_helper portalの設定(推奨)
 ポータルサイトからスコアを確認したり、ライバルの登録をしたりできます。  
 Vaddictで提供される、VF帯ごとの平均スコアをライバル登録することもできます。  
 
 portalの設定をすることで、S難易度及びPUC難易度を表示することもできます。
+
+##
+
+ゲーム画面について直接取得であれば設定不要で使うことができます。  
+カクつく場合やOBS自動制御機能を使いたい場合は配信画面を自動制御したい方は1～6も設定してください。  
+(WebSocket経由のほうが多少負荷が低いかもです)
+
+## 1. OBS(28以降)でwebsocketが使えるように設定する。
+OBSwebsocketについては、インストールされていない場合は[ここ](https://github.com/obsproject/obs-websocket/releases)から最新のalphaってついてないバージョンの(～Windows-Installer.exe)をDLしてインストールしてください。  
+OBSのメニューバー内ツール→WebSocketサーバ設定で以下のように設定してあればOK。
+![image](https://github.com/dj-kata/sdvx_helper/assets/61326119/7b4fd58e-9e0c-4ffc-a875-3ec427312012)
+
 
 ## OBSへの設定(配信・録画したい方向け)
 ## sdvx_helper v1からのデータ取り込み(必要な方向け)
