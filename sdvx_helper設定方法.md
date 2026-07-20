@@ -97,5 +97,5 @@ OBS制御設定画面では各シーン(選曲、プレー中、リザルト)に
 みたいなことが簡単にできます。  
 イベントのタイミング及び制御内容を選択して、`追加`をクリックしてください。  
 登録済みのものは下部のリストビューに一覧表示されます。  
-<img width="889" height="479" alt="image" src="https://github.com/user-attachments/assets/8bfc79ab-74a0-4606-9ec0-c63546e8bd41" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/8bfc79ab-74a0-4606-9ec0-c63546e8bd41" />
 
