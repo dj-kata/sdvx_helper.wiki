@@ -171,3 +171,7 @@ Discord連携設定を行うことで、リザルト画像をDiscordの好きな
 - 通知時のアイコンはWebhookで指定したものが使われる
   - 複数人で共有するサーバを登録する場合でも、別々のwebhookを登録しておけばアイコンで区別可能
 - Webhook設定は複数登録することが可能
+
+# その他の設定
+- [各種HTMLの設定方法](https://github.com/dj-kata/sdvx_helper/wiki/%E5%90%84%E7%A8%AEHTML%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
+- [sdvx_helper v1からのデータ移行方法](https://github.com/dj-kata/sdvx_helper/wiki/sdvx_helper-v1%E3%81%8B%E3%82%89%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E5%8F%96%E3%82%8A%E8%BE%BC%E3%81%BF)
