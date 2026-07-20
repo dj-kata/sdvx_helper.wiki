@@ -10,9 +10,14 @@ cp .env.sample .env
 ```
 **Plesase modify `WUV` to your window-versioned uv path.**
 
-# Test exec
+# Run the main application
 ```bash
 make test
+```
+
+# Run DB editor
+```bash
+make edit
 ```
 
 # build
