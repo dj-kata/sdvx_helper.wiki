@@ -14,7 +14,7 @@ OBSで表示する場合は、表示したいファイルをOBSへドラッグ&�
 <img width="918" alt="image" src="https://github.com/user-attachments/assets/d3aa79dd-3b2a-4ac3-8817-f2f1db735f3b" />
 
 # 各HTMLについて
-## whole_layout_1.html
+## 配信用オーバーレイその1(whole_layout_1.html)
 配信画面風オーバーレイ。  
 現在の曲、その日のプレーログ、単曲プレーログ、ライバル欄がセットになっている。  
 
@@ -22,7 +22,7 @@ OBSで表示する場合は、表示したいファイルをOBSへドラッグ&�
 <img width="1460" alt="image" src="https://github.com/user-attachments/assets/8c4e773e-99d7-4741-a0f3-025e6814814a" />
 
 
-## whole_layout_2.html
+## 配信用オーバーレイその2(whole_layout_2.html)
 配信画面風オーバーレイ。  
 現在の曲、その日のプレーログ、統計情報、単曲プレーログ、ライバル欄がセットになっている。  
 `whole_layout_1.html`よりもゲーム画面用の幅が少し大きい。
@@ -30,4 +30,24 @@ OBSで表示する場合は、表示したいファイルをOBSへドラッグ&�
 推奨サイズ: 1920x1080  
 <img width="1462" alt="image" src="https://github.com/user-attachments/assets/6251485f-13db-4ee0-be41-3ac3ef973771" />
 
-## 
+## 統計情報ビュー(sdvx_stats.html)
+VF内訳及びLvごとのスコアやランプの内訳を一覧表示するビュー。  
+VF対象曲のアイコンについては、選曲画面やリザルト画面で収集するようになっています。
+
+推奨サイズ: 1700x1300  
+<img width="1027" alt="image" src="https://github.com/user-attachments/assets/5b1a853a-25c0-42e5-9d99-f27adad005c4" />
+
+## 曲情報表示ビューv1 (nowplaying_v1.html)
+ジャケット画像+文字で表示するレイアウト。  
+選曲画面でも更新される。(認識できない場合はスキップ)
+
+推奨サイズ: 800x950  
+<img width="295" alt="image" src="https://github.com/user-attachments/assets/9e32710f-94e7-4374-a6da-b56d036043b2" />
+
+## 曲情報表示ビューv2 (nowplaying_v2.html)
+ジャケット画像+文字で表示するレイアウト。アーティスト名も含み、よりスリムなレイアウトとしている。  
+選曲画面でも更新される。(認識できない場合はスキップ)
+
+推奨サイズ: 800x950  
+<img width="295" alt="image" src="https://github.com/user-attachments/assets/9e32710f-94e7-4374-a6da-b56d036043b2" />
+
