@@ -4,7 +4,7 @@ git clone https://github.com/dj-kata/sdvx_helper
 cd sdvx_helper
 ```
 
-# setup .env file
+# Prepare .env file
 ```bash
 cp .env.sample .env
 ```
