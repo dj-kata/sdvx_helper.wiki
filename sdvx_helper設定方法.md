@@ -81,6 +81,9 @@ portal側のライバル機能(他ユーザ/段位平均)をお使いの場合�
 
 <img width="748" alt="image" src="https://github.com/user-attachments/assets/27edc87f-17d5-40c7-b601-21eb3bcb179a" />
 
+- `リザルト画像の情報部のみ切り出して保存する`にチェックすると、以下のようにトリミングした画像が保存されるようになります。
+<img width="1080" alt="sdvx_U N オーエンは彼女なのか？haru_naba Remix_EXH_993_ex5775_EXC-COMP_20260717_220803" src="https://github.com/user-attachments/assets/6eb38ce4-1344-438d-89ff-c6d8371fc4fb" />
+
 ## 2.2 CSVデータ出力設定
 メニューバー内`基本設定` -> `機能設定`タブを開きます。  
 CSV出力先横の`参照`ボタンをクリックし、全自己ベストスコア(CSV形式)の出力先を選択します。  
