@@ -1,4 +1,4 @@
-Windows-versiont uv is necessary for test/build.
+Windows-versioned uv is necessary for test/build.
 
 # Clone this project
 ```bash
