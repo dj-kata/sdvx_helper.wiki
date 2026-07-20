@@ -48,6 +48,6 @@ VF対象曲のアイコンについては、選曲画面やリザルト画面で
 ジャケット画像+文字で表示するレイアウト。アーティスト名も含み、よりスリムなレイアウトとしている。  
 選曲画面でも更新される。(認識できない場合はスキップ)
 
-推奨サイズ: 800x950  
-<img width="295" alt="image" src="https://github.com/user-attachments/assets/9e32710f-94e7-4374-a6da-b56d036043b2" />
+推奨サイズ: 1200x300
+<img width="1120" alt="image" src="https://github.com/user-attachments/assets/a592795f-057c-4451-8c03-eed9a05ae9e0" />
 
