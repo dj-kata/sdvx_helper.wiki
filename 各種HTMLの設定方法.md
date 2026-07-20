@@ -12,3 +12,20 @@ OBSで表示する場合は、表示したいファイルをOBSへドラッグ&�
 追加されたブラウザソースについて、ダブルクリックすると表示されるダイアログにおいて、  
 ソースのサイズを指定することができます(幅、高さの部分)。配信レイアウトに応じて適切に設定してください。
 <img width="918" alt="image" src="https://github.com/user-attachments/assets/d3aa79dd-3b2a-4ac3-8817-f2f1db735f3b" />
+
+# 各HTMLについて
+## whole_layout_1.html
+配信画面風オーバーレイ。  
+現在の曲、その日のプレーログ、単曲プレーログ、ライバル欄がセットになっている。  
+
+推奨サイズ: 1920x1080  
+
+## whole_layout_2.html
+配信画面風オーバーレイ。  
+現在の曲、その日のプレーログ、統計情報、単曲プレーログ、ライバル欄がセットになっている。  
+`whole_layout_1.html`よりもゲーム画面用の幅が少し大きい。
+
+推奨サイズ: 1920x1080  
+<img width="1462" height="823" alt="image" src="https://github.com/user-attachments/assets/6251485f-13db-4ee0-be41-3ac3ef973771" />
+
+## 
