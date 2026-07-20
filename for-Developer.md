@@ -1,3 +1,5 @@
+Windows-versiont uv is necessary for test/build.
+
 # Clone this project
 ```bash
 git clone https://github.com/dj-kata/sdvx_helper
