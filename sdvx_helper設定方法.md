@@ -25,8 +25,8 @@ sdvx_helper.exeをクリックすると実行できます。
 
 以下はお好みで設定してください。
 
-- **1. sdvx_helper portalの設定(推奨)**
-- 2. OBS WebSocketの設定
+- **1 sdvx_helper portalの設定(推奨)**
+- 2 OBS WebSocketの設定
   - 直接取得だとPCが重くなる方
   - 配信画面を自動制御したい方
 
