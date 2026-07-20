@@ -51,3 +51,9 @@ VF対象曲のアイコンについては、選曲画面やリザルト画面で
 推奨サイズ: 1200x300
 <img width="1120" alt="image" src="https://github.com/user-attachments/assets/a592795f-057c-4451-8c03-eed9a05ae9e0" />
 
+## (v1相当)曲情報表示ビューold (nowplaying_old.html)
+切り出した画像のみのレイアウト。  
+v1と同等の機能としているため、**選曲画面では更新されない。**
+
+推奨サイズ: 800x870  
+<img width="375" alt="image" src="https://github.com/user-attachments/assets/5856f214-1582-434f-b131-0552b25fe961" />
