@@ -2,6 +2,7 @@
 - インストール・設定方法(本ページに記載)
 - [各種HTMLの設定方法](https://github.com/dj-kata/sdvx_helper/wiki/%E5%90%84%E7%A8%AEHTML%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
 - [sdvx_helper v1からのデータ移行方法](https://github.com/dj-kata/sdvx_helper/wiki/sdvx_helper-v1%E3%81%8B%E3%82%89%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E5%8F%96%E3%82%8A%E8%BE%BC%E3%81%BF)
+- [開発者向け](https://github.com/dj-kata/sdvx_helper/wiki/for-Developer)
 
 # 推奨環境
 以下の環境で検証しています。  
