@@ -1,5 +1,5 @@
-Windows-versioned uv is necessary for test/build.
-FYI: https://docs.astral.sh/uv/getting-started/installation/#__tabbed_1_2
+Windows-versioned uv is necessary for test/build.  
+Please refer to following: https://docs.astral.sh/uv/getting-started/installation/#__tabbed_1_2
 
 # Clone this project
 ```bash
