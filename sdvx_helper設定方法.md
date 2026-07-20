@@ -39,7 +39,7 @@ Vaddictで提供される、VF帯ごとの平均スコアをライバル登録�
 portalの設定をすることで、S難易度及びPUC難易度を表示することもできます。
 
 ### 1-1. sdvx_helper portalのアカウントを作成する。
-アカウントをお持ちでない場合は、[maya2_SDVX](https://sdvx.maya2silence.com/)のアカウントを作成してください。
+アカウントをお持ちでない場合は、[maya2_SDVX](https://sdvx.maya2silence.com/)のアカウントを作成してください。  
 sdvx_helper portalへログインできることを確認してください。
 https://sh-portal.maya2silence.com/login
 
