@@ -35,7 +35,7 @@ VF内訳及びLvごとのスコアやランプの内訳を一覧表示するビ�
 VF対象曲のアイコンについては、選曲画面やリザルト画面で収集するようになっています。
 
 推奨サイズ: 1700x1300  
-<img width="1027" alt="image" src="https://github.com/user-attachments/assets/5b1a853a-25c0-42e5-9d99-f27adad005c4" />
+<img width="911" alt="image" src="https://github.com/user-attachments/assets/a59ef653-1df9-4f53-9592-224966d7c11e" />
 
 ## 曲情報表示ビューv1 (nowplaying_v1.html)
 ジャケット画像+文字で表示するレイアウト。  
