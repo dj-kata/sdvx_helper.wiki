@@ -1,3 +1,8 @@
+# メニュー
+- インストール・設定方法(本ページに記載)
+- [各種HTMLの設定方法](https://github.com/dj-kata/sdvx_helper/wiki/%E5%90%84%E7%A8%AEHTML%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
+- [sdvx_helper v1からのデータ移行方法](https://github.com/dj-kata/sdvx_helper/wiki/sdvx_helper-v1%E3%81%8B%E3%82%89%E3%81%AE%E3%83%87%E3%83%BC%E3%82%BF%E5%8F%96%E3%82%8A%E8%BE%BC%E3%81%BF)
+
 # 推奨環境
 以下の環境で検証しています。  
 ```
@@ -26,7 +31,8 @@ sdvx_helper.exeをクリックすると実行できます。
 以下はお好みで設定してください。
 
 - **1 sdvx_helper portalの設定(推奨)**
-- 2 OBS WebSocketの設定
+- 2 データ保存などの基本設定
+- 3 OBS WebSocketの設定
   - 直接取得だとPCが重くなる方
   - 配信画面を自動制御したい方
 
@@ -58,17 +64,25 @@ portal側のライバル機能(他ユーザ/段位平均)をお使いの場合�
 必要に応じて基本設定`ライバル登録`タブの`再取得`ボタンをクリックしておいてください。  
 (次回起動時には自動で読み込まれます)
 
-# 2. OBS連携設定
-## 2-1. OBS(28以降)でwebsocketが使えるように設定する。
+# 2. データ保存などの基本設定
+## 2.1 リザルト画像関連
+- `画像保存先`に設定したフォルダ内にリザルト画像が自動保存されます
+- 保存形式について、JPGとするとデータサイズが9割ほど削減できます(PNG: 約2MB, JPG: 約300KB)
+- 更新条件などはお好みで設定してください
+
+<img width="748" alt="image" src="https://github.com/user-attachments/assets/27edc87f-17d5-40c7-b601-21eb3bcb179a" />
+
+# 3. OBS連携設定
+## 3-1. OBS(28以降)でwebsocketが使えるように設定する。
 OBSwebsocketについては、インストールされていない場合は[ここ](https://github.com/obsproject/obs-websocket/releases)から最新のalphaってついてないバージョンの(～Windows-Installer.exe)をDLしてインストールしてください。  
 OBSのメニューバー内ツール→WebSocketサーバ設定で以下のように設定してあればOK。
 ![image](https://github.com/dj-kata/sdvx_helper/assets/61326119/7b4fd58e-9e0c-4ffc-a875-3ec427312012)
 
-## 2-2. 必要に応じてキャプチャ方式を変更する
+## 3-2. 必要に応じてキャプチャ方式を変更する
 sdvx_helper.exeを実行し、メニューバーから基本設定を開く。  
 画面取得をOBSWebSocketとしたい場合は、`キャプチャ設定`タブ内のキャプチャ方式について`OBS WebSocket`を選択し、OKをクリックする。
 
-## 2-3. WebSocket設定
+## 3-3. WebSocket設定
 ファイル->OBS制御設定を選択する。
 **ゲーム画面を直接取得としながらOBS自動制御機能のみ使いたい場合**は、`直接取得でもOBS制御を使う`にチェックしてください。  
 ポート、パスワードについて1で設定したものを入力する。
@@ -87,7 +101,7 @@ OBS接続状態が`未接続`となる場合はこの辺を疑いましょう。
 
 OKをクリックしてOBS設定画面を閉じます。
 
-## 2-4. (必要に応じて)OBS自動制御設定
+## 3-4. (必要に応じて)OBS自動制御設定
 OBS制御設定画面では各シーン(選曲、プレー中、リザルト)において、  
 シーン切り替えやソースの表示・非表示の制御ができます。  
 
