@@ -23,7 +23,7 @@ make test
 make edit
 ```
 
-# build
+# Build
 ```bash
 make
 ```
