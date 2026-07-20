@@ -32,7 +32,8 @@ sdvx_helper.exeをクリックすると実行できます。
 
 - **1 sdvx_helper portalの設定(推奨)**
 - 2 データ保存などの基本設定
-- 3 OBS WebSocketの設定
+- 3 ライバル設定
+- 4 OBS WebSocketの設定
   - 直接取得だとPCが重くなる方
   - 配信画面を自動制御したい方
 
@@ -66,23 +67,59 @@ portal側のライバル機能(他ユーザ/段位平均)をお使いの場合�
 
 # 2. データ保存などの基本設定
 ## 2.1 リザルト画像関連
+メニューバー内`基本設定` -> `画像保存`タブを開きます。
+
 - `画像保存先`に設定したフォルダ内にリザルト画像が自動保存されます
 - 保存形式について、JPGとするとデータサイズが9割ほど削減できます(PNG: 約2MB, JPG: 約300KB)
 - 更新条件などはお好みで設定してください
 
 <img width="748" alt="image" src="https://github.com/user-attachments/assets/27edc87f-17d5-40c7-b601-21eb3bcb179a" />
 
-# 3. OBS連携設定
-## 3-1. OBS(28以降)でwebsocketが使えるように設定する。
+## 2.2 CSVデータ出力設定
+メニューバー内`基本設定` -> `機能設定`タブを開きます。  
+CSV出力先横の`参照`ボタンをクリックし、全自己ベストスコア(CSV形式)の出力先を選択します。  
+ここで、**Googleドライブ上のフォルダを指定する**ことで、ライバル機能から利用することができます。
+
+# ライバル設定
+sdvx_helperでは、ライバルのスコアを登録して比較する機能も搭載しています。  
+
+登録されたライバルのスコアは、ライバル表示用HTML(template/rival.htmlなど)やスコアビューワから確認できます。
+<img width="557" alt="image" src="https://github.com/user-attachments/assets/495dff6e-2f2e-420c-9fde-faffb71853c9" />
+
+以下のライバルを扱うことができます。
+- sdvx_helper portal側のライバル機能 (5人まで)
+  - portal上のユーザ
+  - [VF帯別 仮想プレイヤー](https://vaddict.b35.jp/news/2024/020200.php)
+- 本体側のライバル機能 (人数無制限、Googleドライブ上で公開設定が必須)
+  - sdvx_helperのCSV形式
+  - SOUND VOLTEX AC版の公式CSV
+
+portal側のライバル機能では、5人まで登録することができます。  
+sdvx_helper側のライバル機能は人数制限がありませんが、Googleドライブ経由でのアクセスとなるため、  
+何かの弾みにファイルが削除された場合などに読めなくなる点に注意してください。
+
+## sdvx_helper portal側のライバル機能
+portal上の`マイページ` -> `ライバルの登録・削除`から登録ページを開いて登録してください。
+<img width="850" alt="image" src="https://github.com/user-attachments/assets/4bfa4835-c3bd-4a2a-8108-b119e888dfe5" />
+
+## 本体側のライバル機能
+メニューバー内`基本設定` -> `ライバル登録`タブを開きます。
+
+ライバル名とGoogleドライブ上のURLを入力し、`追加`をクリックすることで登録できます。  
+ライバル名横のチェックボックスにより、一時的に無効化することもできます。無効化されたライバルはランキングに表示されません。  
+<img width="739" alt="image" src="https://github.com/user-attachments/assets/350426f3-a413-4663-b546-a584ac6b8ef8" />
+
+# 4. OBS連携設定
+## 4-1. OBS(28以降)でwebsocketが使えるように設定する。
 OBSwebsocketについては、インストールされていない場合は[ここ](https://github.com/obsproject/obs-websocket/releases)から最新のalphaってついてないバージョンの(～Windows-Installer.exe)をDLしてインストールしてください。  
 OBSのメニューバー内ツール→WebSocketサーバ設定で以下のように設定してあればOK。
 ![image](https://github.com/dj-kata/sdvx_helper/assets/61326119/7b4fd58e-9e0c-4ffc-a875-3ec427312012)
 
-## 3-2. 必要に応じてキャプチャ方式を変更する
+## 4-2. 必要に応じてキャプチャ方式を変更する
 sdvx_helper.exeを実行し、メニューバーから基本設定を開く。  
 画面取得をOBSWebSocketとしたい場合は、`キャプチャ設定`タブ内のキャプチャ方式について`OBS WebSocket`を選択し、OKをクリックする。
 
-## 3-3. WebSocket設定
+## 4-3. WebSocket設定
 ファイル->OBS制御設定を選択する。
 **ゲーム画面を直接取得としながらOBS自動制御機能のみ使いたい場合**は、`直接取得でもOBS制御を使う`にチェックしてください。  
 ポート、パスワードについて1で設定したものを入力する。
@@ -101,7 +138,7 @@ OBS接続状態が`未接続`となる場合はこの辺を疑いましょう。
 
 OKをクリックしてOBS設定画面を閉じます。
 
-## 3-4. (必要に応じて)OBS自動制御設定
+## 4-4. (必要に応じて)OBS自動制御設定
 OBS制御設定画面では各シーン(選曲、プレー中、リザルト)において、  
 シーン切り替えやソースの表示・非表示の制御ができます。  
 
