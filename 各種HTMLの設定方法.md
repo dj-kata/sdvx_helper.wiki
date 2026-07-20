@@ -57,3 +57,15 @@ v1と同等の機能としているため、**選曲画面では更新されな�
 
 推奨サイズ: 800x870  
 <img width="375" alt="image" src="https://github.com/user-attachments/assets/5856f214-1582-434f-b131-0552b25fe961" />
+
+## 単曲プレーログビュー (history_cursong.html)
+その曲のプレーログを表示するためのビュー。  
+
+推奨サイズ: 1920x1080 (高さはお好みで)  
+<img width="415" alt="image" src="https://github.com/user-attachments/assets/2a5d3b04-9838-4be9-b012-0cb95aeba084" />
+
+## ライバル欄ビュー (rival.html)
+ライバル欄を表示するためのビュー。  
+
+推奨サイズ: 1920x1080 (高さはお好みで)  
+<img width="420" alt="image" src="https://github.com/user-attachments/assets/84540b4a-2d5a-4d36-9b15-c8585b7ec18f" />
