@@ -1,4 +1,4 @@
-Windows-versioned uv is necessary for test/build.  
+Windows-versioned uv is necessary for test/build sdvx_helper v2.  
 Please refer to following: https://docs.astral.sh/uv/getting-started/installation/#__tabbed_1_2
 
 # Clone this project
