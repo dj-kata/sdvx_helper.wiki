@@ -1,3 +1,5 @@
+[説明書top](https://github.com/dj-kata/sdvx_helper/wiki/sdvx_helper%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
+
 主にOBSを使った配信をする人向けに、sdvx_helper内の情報を表示するためのHTMLを提供しています。
 
 **注意**: sdvx_helper v1のHTMLから表示方式が変わっており、**v1のHTMLは使うことができません**。移行された方は新規に設定してください。
