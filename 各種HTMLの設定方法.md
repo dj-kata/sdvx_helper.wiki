@@ -28,7 +28,7 @@ OBSで表示する場合は、表示したいファイルをOBSへドラッグ&�
 `whole_layout_1.html`よりもゲーム画面用の幅が少し大きい。
 
 推奨サイズ: 1920x1080  
-<img width="1462" alt="image" src="https://github.com/user-attachments/assets/6251485f-13db-4ee0-be41-3ac3ef973771" />
+<img width="1461" alt="image" src="https://github.com/user-attachments/assets/61ef03ef-64aa-4189-be94-aae1a8517769" />
 
 ## 統計情報ビュー(sdvx_stats.html)
 VF内訳及びLvごとのスコアやランプの内訳を一覧表示するビュー。  
