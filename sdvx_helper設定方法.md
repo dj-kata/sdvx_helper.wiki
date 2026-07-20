@@ -36,6 +36,8 @@ sdvx_helper.exeをクリックすると実行できます。
 - 4 OBS WebSocketの設定
   - 直接取得だとPCが重くなる方
   - 配信画面を自動制御したい方
+- 5 Discord Webhook設定
+  - 自分のDiscordサーバへリザルト画像を自動送信したい方
 
 ## 1. sdvx_helper portalの設定(推奨)
 必須ではないですが設定することをおすすめします。  
@@ -150,3 +152,22 @@ OBS制御設定画面では各シーン(選曲、プレー中、リザルト)に
 登録済みのものは下部のリストビューに一覧表示されます。  
 <img width="889" alt="image" src="https://github.com/user-attachments/assets/8bfc79ab-74a0-4606-9ec0-c63546e8bd41" />
 
+# 5. Discord Webhook設定
+Discord連携設定を行うことで、リザルト画像をDiscordの好きなチャンネルに送信することができます。
+
+自分のDiscordサーバに以下のようなプレーログを自動投稿することができます。  
+<img width="665" height="772" alt="image" src="https://github.com/user-attachments/assets/5b75813f-8f27-4b0d-b993-57ed57f93273" />
+
+メニューバーの`ファイル` -> `Discord連携設定`から設定できます。  
+画面上部のDiscord Webhook URLを入力したうえで、送信条件をお好みで設定してください。  
+<img width="555" height="538" alt="image" src="https://github.com/user-attachments/assets/f5e7f854-ead6-437e-ac92-5d69ddeef969" />
+
+ちなみに、WebhookはDiscord上でテキストチャンネルを編集->連携サービス->ウェブフックから作成できます。  
+ウェブフックURLをコピーしてsdvx_helperに入力してください。
+![image](https://github.com/dj-kata/sdvx_helper/assets/61326119/a9b643e0-0203-4608-982b-0187c4d34c73)
+
+本機能についての主な仕様は以下の通り。
+- 通知時の名前は設定画面のプレーヤー名が使われる
+- 通知時のアイコンはWebhookで指定したものが使われる
+  - 複数人で共有するサーバを登録する場合でも、別々のwebhookを登録しておけばアイコンで区別可能
+- Webhook設定は複数登録することが可能
