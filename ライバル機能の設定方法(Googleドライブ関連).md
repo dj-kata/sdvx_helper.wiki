@@ -7,7 +7,7 @@ v.1.0.13でライバル機能を追加しました。
 - Googleドライブ上に保存したcsvファイルを利用
   - アプリ終了時に自分のプレーデータをGoogleドライブへ自動保存する
   - 設定画面からライバルのcsvファイルのURLを登録する
-- 選曲画面やリザルト画面でライバル欄ビュー(out\rival.html)が更新される
+- 選曲画面やリザルト画面でライバル欄ビュー(template\rival.html)が更新される
 
 ![image](https://github.com/dj-kata/sdvx_helper/assets/61326119/9bf84220-a720-4a67-97fb-65c10e2c0c4c)
 
