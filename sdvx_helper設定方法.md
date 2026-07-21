@@ -133,7 +133,7 @@ CSVファイルは以下のように共有設定をしておいてください�
 ![image](https://github.com/dj-kata/sdvx_helper/assets/61326119/7f2acc54-fdc9-4f12-bcb5-d628b4b3f8fd)
 
 3については、以下のようになっていればOKです。  
-![image](https://github.com/dj-kata/sdvx_helper/assets/61326119/d7a195ea-91c9-4bbc-8f03-ae15dd0f555c)
+<img width="507" alt="image" src="https://github.com/user-attachments/assets/4c0b14c2-a058-464b-a89e-e4fabd6ef4d4" />
 
 PCにGoogleドライブをインストールしたくない場合は、csvファイルを自分でGoogleドライブにアップロードしても一応OKです。  
 
